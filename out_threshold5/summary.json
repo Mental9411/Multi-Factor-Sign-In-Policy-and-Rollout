@@ -1,0 +1,43 @@
+{
+  "total_sign_ins": 10362,
+  "decisions": {
+    "allow": 3351,
+    "ask": 5614,
+    "block": 1397
+  },
+  "by_rule": {
+    "R2": 141,
+    "R7": 8238,
+    "R3": 28,
+    "R6": 1188,
+    "R1": 1,
+    "R4": 651,
+    "R5": 115
+  },
+  "wrongly_blocked_successes": 595,
+  "departments": {
+    "Call centre": {
+      "allow": 1093,
+      "ask": 2008,
+      "block": 125
+    },
+    "Depots": {
+      "ask": 2694,
+      "allow": 1026,
+      "block": 519
+    },
+    "Finance": {
+      "block": 59,
+      "allow": 531
+    },
+    "Head office": {
+      "ask": 912,
+      "block": 655,
+      "allow": 234
+    },
+    "IT": {
+      "allow": 467,
+      "block": 39
+    }
+  }
+}

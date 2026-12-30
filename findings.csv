@@ -1,0 +1,7 @@
+severity,finding,evidence,action
+Critical,GCL140 targeted password attack,336 failed sign-ins associated with GCL140 on 24 Nov; distributed source addresses in 192.0.2.0/24; no successful event from those source addresses in the observed burst,Temporarily disable/reset credentials after identity verification; revoke sessions/tokens; inspect mailbox rules and audit logs; contact account owner
+High,svc-backup used from unapproved address,One sign-in from 203.0.113.200 instead of 203.0.113.10,"Block source, rotate service credential, inspect host and service configuration, verify owner"
+High,svc-scanner legacy protocol after exception expiry,Old protocol activity observed after 2026-11-20 exception end date,Upgrade copier/service integration and remove legacy protocol; do not extend exception without compensating controls
+High,GCL088 legacy mail exception expired before dataset,Exception ended 2026-10-31; old protocol sign-in observed during November,Block legacy access and help user migrate to modern sign-in
+Medium,Successful sessions denied by strict high-app rule,556 successful sessions use weaker methods on Finance System/Admin Portal/VPN,Pre-enrol phishing-resistant MFA and test access before enforcement; do not silently downgrade policy
+Medium,Unapproved non-India sign-ins,651 sign-ins from country values other than India; policy blocks without matching travel record,Review the 2 approved travel records; validate geolocation and VPN egress before treating every event as malicious

@@ -1,0 +1,596 @@
+time,account,app,method,device,managed_device,address,country,protocol,result,decision,rule,reason,department
+2026-11-02 08:41:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-02 09:10:02,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-02 09:15:11,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 09:17:28,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 09:28:46,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 09:42:32,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-02 09:43:00,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 09:46:10,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 10:12:08,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-02 10:19:19,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-02 10:25:54,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-02 13:03:25,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 13:03:33,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 13:19:16,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 13:28:11,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 13:49:12,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-02 13:56:37,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 08:38:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-03 09:07:37,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:12:46,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:26:08,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:26:27,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:26:39,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:33:21,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-03 09:34:20,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:45:32,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:48:00,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 09:56:32,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 10:04:55,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 10:28:50,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 10:30:18,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 10:31:32,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 10:55:07,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-03 13:15:22,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:19:38,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:21:05,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:31:20,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:33:44,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:45:24,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 13:50:15,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 18:00:01,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 18:03:15,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-03 18:44:17,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 08:00:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-04 09:00:32,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:12:13,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:15:59,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-04 09:16:00,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:17:05,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-04 09:19:59,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:22:43,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:26:00,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:32:46,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:33:11,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:35:01,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:36:31,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:37:45,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-04 09:37:56,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:39:41,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:44:50,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:47:29,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 09:55:18,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 10:09:02,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 10:14:37,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-04 10:19:28,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 10:44:43,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-04 10:56:46,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 13:21:48,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 13:47:46,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 13:53:40,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-04 18:19:20,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 08:04:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-05 09:03:33,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:03:51,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:05:30,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:08:15,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:12:31,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:13:28,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:15:56,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:43:11,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:49:01,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 09:54:09,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 10:13:57,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 10:29:53,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 10:45:08,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 10:53:35,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 13:29:14,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 13:42:04,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 13:46:04,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 18:00:55,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 18:36:28,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 18:39:29,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-05 18:40:12,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 08:33:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-06 09:01:43,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:30:25,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:34:11,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:36:39,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:40:49,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:44:30,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:46:11,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 09:59:36,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:23:45,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:26:05,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:28:21,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:48:10,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:48:22,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 10:58:26,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-06 13:11:36,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 13:15:03,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-06 13:15:52,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 13:20:14,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 13:23:42,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 13:33:14,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 13:53:29,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:02:24,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:11:08,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-06 18:21:09,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:23:43,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:31:14,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:55:17,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-06 18:55:37,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 08:58:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-07 09:24:25,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-07 09:29:59,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 09:34:54,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 09:39:36,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 09:43:13,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-07 09:43:48,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 09:47:37,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-07 09:48:54,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-07 10:54:14,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 13:04:27,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-07 18:16:26,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-08 08:31:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-09 08:19:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-09 09:07:44,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:11:15,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:28:07,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:29:49,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:39:43,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-09 09:43:58,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-09 09:44:19,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:58:02,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 09:58:07,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 10:05:58,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 10:40:50,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 10:48:37,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 13:14:38,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 13:22:52,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 13:36:15,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-09 13:38:45,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 13:40:57,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 13:56:56,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 18:01:00,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-09 18:01:20,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 18:14:07,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 18:21:28,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 18:41:25,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-09 18:53:48,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 08:19:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-10 09:04:56,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:16:18,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:24:54,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:26:35,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-10 09:31:01,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:35:34,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:49:10,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 09:52:41,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 10:01:12,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 10:06:51,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 10:20:58,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 10:37:24,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 10:58:22,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 18:12:28,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-10 18:27:40,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-10 18:43:53,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 08:05:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-11 09:00:09,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:03:53,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:04:29,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:07:29,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:13:00,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:19:21,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:35:21,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:36:31,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:45:00,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-11 09:45:27,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-11 09:52:16,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:53:57,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:54:01,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-11 09:55:02,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:55:19,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:55:39,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-11 09:56:20,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 09:57:17,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 10:06:10,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 10:20:52,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 10:28:57,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 10:58:45,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 13:01:11,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 13:31:21,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 13:40:59,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-11 18:08:37,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 18:08:45,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 18:26:09,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 18:30:36,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 18:38:05,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-11 18:58:07,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 08:26:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-12 09:09:51,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:11:32,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:15:45,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:24:26,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:26:06,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-12 09:29:31,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:45:26,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:54:56,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 09:58:40,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 10:10:01,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 10:19:56,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 10:21:29,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 10:29:45,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 10:53:01,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-12 13:11:05,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 13:12:03,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 13:29:27,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-12 13:33:42,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 13:41:54,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 13:51:24,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 18:06:10,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 18:08:28,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-12 18:23:11,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 08:55:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-13 09:02:28,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:03:11,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:10:03,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:16:00,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:19:06,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-13 09:21:35,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:29:31,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:34:42,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:51:50,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 09:53:43,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 10:03:51,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 10:18:34,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 10:21:49,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-13 10:49:38,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:02:36,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:13:20,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:20:23,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:35:50,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:39:01,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:40:58,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-13 13:59:22,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 08:23:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-14 09:04:45,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 09:18:44,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 09:26:33,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-14 09:36:54,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 09:38:24,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 09:43:30,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 09:58:13,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 10:01:59,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 10:08:55,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 10:37:34,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 10:40:15,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 10:48:40,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 13:11:23,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 13:13:26,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 13:17:36,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 13:32:46,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 18:02:23,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-14 18:07:53,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 18:13:27,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 18:21:04,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-14 18:43:58,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-15 08:52:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-16 08:43:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-16 09:00:58,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:04:05,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:12:41,GCL172,VPN,password,D-172,yes,192.0.2.44,Nepal,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:13:55,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:17:15,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:17:53,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:23:14,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:27:07,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:40:59,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-16 09:43:18,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:51:05,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 09:55:43,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 10:01:39,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 10:12:18,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 10:23:00,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-16 10:27:00,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 10:54:47,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 13:00:42,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 13:19:42,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 13:31:54,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 13:47:13,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 13:52:26,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-16 18:17:38,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-16 18:29:46,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-16 18:47:51,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 08:23:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-17 09:01:01,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:01:09,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-17 09:04:32,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-17 09:09:02,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:18:31,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:21:54,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:30:06,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:32:33,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:36:19,GCL172,VPN,password,D-172,yes,192.0.2.44,Nepal,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:39:54,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:42:17,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-17 09:47:10,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:48:09,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 09:55:53,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 10:10:43,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 10:22:37,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 10:45:52,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 13:07:53,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 13:09:10,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-17 13:28:01,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 13:34:39,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:11:00,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:14:10,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:21:23,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:22:01,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-17 18:25:17,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:32:42,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:46:55,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-17 18:51:34,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 08:16:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-18 09:07:28,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-18 09:14:33,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:18:37,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:24:57,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:26:20,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:29:03,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:29:25,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:35:53,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 09:36:15,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-18 09:43:18,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 10:11:06,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 10:11:27,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 10:16:40,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 10:42:31,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 10:43:47,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 13:30:30,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 13:31:16,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 13:33:45,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 13:36:54,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 13:37:09,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 18:07:57,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-18 18:08:22,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 18:24:18,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-18 18:36:03,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 03:12:00,svc-backup,Admin Portal,password,unknown,no,203.0.113.200,India,modern,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-19 08:46:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-19 09:00:27,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:05:58,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:09:52,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:18:44,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:19:03,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:21:59,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:25:14,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:26:22,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:32:50,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 09:43:03,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-19 13:02:50,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 13:03:39,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-19 13:03:56,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 13:22:43,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 13:28:08,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:20:25,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:29:50,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:34:24,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:35:48,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:43:56,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-19 18:47:35,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-19 18:58:14,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 08:07:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-20 09:04:11,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:04:21,GCL172,VPN,password,D-172,yes,192.0.2.44,Nepal,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:07:52,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-20 09:10:28,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:12:22,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:21:36,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:33:26,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:33:35,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 09:42:05,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 10:16:44,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 10:19:09,GCL157,VPN,password,D-157,yes,198.51.100.158,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 10:43:02,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 10:52:45,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-20 10:57:08,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 13:14:39,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 13:22:53,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 13:30:33,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 13:47:25,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-20 18:04:17,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 18:11:47,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 18:27:46,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 18:35:04,GCL175,VPN,password,D-175,no,198.51.100.176,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-20 18:54:42,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 08:35:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-21 09:04:00,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:05:47,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:07:15,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:08:52,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-21 09:10:01,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:15:02,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:29:08,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 09:31:41,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 10:09:26,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 10:45:14,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-21 10:46:39,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 10:53:37,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 11:42:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-21 13:06:41,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 13:12:51,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 13:40:10,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-21 18:04:45,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:15:21,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:27:11,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:37:00,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:44:14,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:48:43,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-21 18:54:04,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-22 08:22:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-22 11:53:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-23 08:53:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-23 09:00:17,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:05:00,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:12:02,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:20:59,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:21:56,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:22:20,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:22:45,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:32:32,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-23 09:49:27,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 09:58:55,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-23 10:02:44,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 10:16:02,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 10:41:48,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 11:33:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-23 13:03:38,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 13:16:44,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 13:27:25,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:05:03,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:13:56,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:20:29,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-23 18:21:48,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:35:34,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:37:09,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-23 18:49:32,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 03:15:04,GCL183,Mail,password,unknown,no,192.0.2.107,Other,modern,success,block,R4,Sign-in outside India without matching approved travel,Head office
+2026-11-24 08:38:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-24 09:00:29,GCL165,VPN,password,D-165,no,198.51.100.166,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:17:57,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:22:34,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:30:40,GCL189,VPN,password,D-189,yes,198.51.100.190,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:37:44,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:42:26,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:44:11,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 09:48:07,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 10:02:17,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-24 10:29:52,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 10:42:01,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 10:47:10,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 10:47:34,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-24 10:48:37,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 10:58:58,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 11:46:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-24 13:17:58,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 13:27:39,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 13:28:51,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 13:39:06,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 13:58:49,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 18:00:19,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 18:01:04,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-24 18:04:49,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-24 18:28:01,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-24 18:53:48,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 08:05:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-25 09:01:33,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:13:23,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-25 09:16:30,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:23:37,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:28:15,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:34:28,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:35:19,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:42:38,GCL188,VPN,password+sms,D-188,yes,198.51.100.189,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:45:14,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 09:53:39,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 10:06:23,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 10:07:26,GCL191,VPN,password,D-191,no,198.51.100.192,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 10:50:12,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 10:53:37,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 10:59:40,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 11:08:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-25 13:03:00,GCL177,VPN,password,D-177,no,198.51.100.178,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 13:36:03,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 13:40:46,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-25 13:43:35,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 13:46:25,GCL190,VPN,password,D-190,yes,198.51.100.191,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 18:09:07,GCL166,VPN,password+sms,D-166,no,192.0.2.44,Singapore,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 18:25:08,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-25 18:48:26,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 08:51:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-26 09:02:14,GCL184,VPN,password,D-184,yes,198.51.100.185,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:04:35,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-26 09:07:38,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:08:29,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:10:14,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:12:15,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:20:57,GCL171,VPN,password+sms,D-171,no,198.51.100.172,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:45:49,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 09:50:11,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 10:16:02,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 10:16:18,GCL173,VPN,password,D-173,yes,198.51.100.174,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 10:44:08,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 10:51:13,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 11:20:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-26 13:01:10,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:07:41,GCL181,VPN,password,D-181,yes,198.51.100.182,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:15:26,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:25:37,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:33:51,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:42:36,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 13:55:15,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-26 18:03:37,GCL160,VPN,password,D-160,no,198.51.100.161,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 18:28:54,GCL151,Finance System,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-26 18:38:16,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-26 18:39:51,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 18:40:33,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 18:49:10,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-26 18:56:28,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-27 08:42:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-27 09:03:58,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:10:29,GCL170,VPN,password+sms,D-170,yes,198.51.100.171,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:13:17,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:17:07,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:17:55,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:24:10,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:25:37,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:31:33,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:34:49,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:41:05,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-27 09:46:42,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 09:58:59,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-27 10:04:20,GCL172,VPN,password,D-172,yes,198.51.100.173,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 10:17:23,GCL158,VPN,password+sms,D-158,yes,198.51.100.159,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 10:47:02,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 10:50:29,GCL151,VPN,password+sms,D-151,yes,198.51.100.152,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-27 11:25:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-27 13:23:25,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 13:26:20,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 13:26:31,GCL180,VPN,password,D-180,yes,198.51.100.181,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 18:27:33,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-27 18:36:37,GCL187,VPN,password+sms,D-187,no,198.51.100.188,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 08:08:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-28 09:02:30,GCL162,VPN,password,D-162,yes,198.51.100.163,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:07:36,GCL153,Finance System,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-28 09:09:01,GCL182,VPN,password+sms,D-182,no,198.51.100.183,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:12:49,GCL176,VPN,password+sms,D-176,yes,198.51.100.177,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:13:31,GCL167,VPN,password,D-167,yes,198.51.100.168,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:17:22,GCL169,VPN,password+sms,D-169,no,198.51.100.170,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:18:25,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:23:30,GCL163,VPN,password,D-163,yes,198.51.100.164,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:37:59,GCL178,VPN,password+sms,D-178,yes,198.51.100.179,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:39:06,GCL193,VPN,password,D-193,no,198.51.100.194,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:53:21,GCL174,VPN,password,D-174,yes,198.51.100.175,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 09:59:47,GCL194,VPN,password,D-194,no,198.51.100.195,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 10:11:36,GCL186,VPN,password,D-186,yes,198.51.100.187,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 10:14:39,GCL192,VPN,password,D-192,yes,198.51.100.193,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 10:37:00,GCL200,Admin Portal,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-28 10:52:05,GCL166,VPN,password+sms,D-166,no,198.51.100.167,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 11:40:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT
+2026-11-28 13:01:45,GCL185,VPN,password,D-185,yes,198.51.100.186,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 13:05:07,GCL200,VPN,password+sms,D-200,yes,198.51.100.201,India,modern,success,block,R6,High-impact app requires passkey or password plus app,IT
+2026-11-28 13:13:12,GCL153,VPN,password+sms,D-153,yes,198.51.100.154,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Finance
+2026-11-28 13:13:37,GCL161,VPN,password+sms,D-161,yes,198.51.100.162,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 13:39:03,GCL196,VPN,password,D-196,yes,198.51.100.197,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 13:45:27,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 13:52:43,GCL168,VPN,password,D-168,no,198.51.100.169,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 13:59:13,GCL179,VPN,password,D-179,no,198.51.100.180,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 18:27:20,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 18:37:56,GCL183,VPN,password,D-183,yes,198.51.100.184,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 18:46:26,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-28 18:52:30,GCL164,VPN,password,D-164,yes,198.51.100.165,India,modern,success,block,R6,High-impact app requires passkey or password plus app,Head office
+2026-11-29 08:51:00,GCL088,Mail,password,D-088,no,198.51.100.89,India,old,success,block,R3,Legacy mail protocol has no active written exception,Depots
+2026-11-29 11:31:00,svc-scanner,Mail,password,copier,no,203.0.113.12,India,old,success,block,R2,Service account address or protocol is not permitted,IT

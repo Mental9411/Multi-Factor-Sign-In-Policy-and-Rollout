@@ -1,0 +1,9 @@
+group,people_count,preferred_method,cost_inr_per_person,extended_cost_inr,reason,rollout_note
+Finance,14,Security key,1900,26600,Phishing-resistant and does not rely on a phone; suitable for high-impact finance access,Issue one named key per person; separately budget backup keys if required
+IT,8,Security key,1900,15200,Phishing-resistant and works on shared workstations,Issue one named key per person; separately budget backup keys if required
+Depot staff without smartphone or using shared computers,51,Security key,1900,96900,No smartphone required and works on shared computers,Provide one named key per user; never leave keys plugged in
+Call centre staff without smartphone,2,Security key,1900,3800,Provides a usable second step without a smartphone,Provide one named key per user
+Head office staff without smartphone,6,Security key,1900,11400,Provides a usable second step without a smartphone,Provide one named key per user
+Call centre,62,Passkey on own phone,0,Strong phishing-resistant method and no per-user licence cost,Confirm compatibility and user consent
+Depot staff with smartphone and personal workstation,27,Passkey on own phone,0,Strong phishing-resistant method and no per-user licence cost,Confirm compatibility and user consent
+Head office staff with smartphone,34,Passkey on own phone,0,Strong phishing-resistant method and no per-user licence cost,Confirm compatibility and user consent

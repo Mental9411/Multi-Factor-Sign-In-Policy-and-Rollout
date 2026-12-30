@@ -1,0 +1,19 @@
+{
+  "baseline_threshold_10": {
+    "allow": 3351,
+    "ask": 5617,
+    "block": 1394
+  },
+  "proposed_threshold_5": {
+    "allow": 3351,
+    "ask": 5614,
+    "block": 1397
+  },
+  "delta": {
+    "allow": 0,
+    "ask": -3,
+    "block": 3
+  },
+  "successful_historical_sessions_blocked_baseline": 595,
+  "successful_historical_sessions_blocked_threshold_5": 595
+}

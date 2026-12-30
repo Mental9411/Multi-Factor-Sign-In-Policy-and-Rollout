@@ -275,5 +275,3 @@ Before submitting:
 This project demonstrates defensive IAM concepts including ordered sign-in policy evaluation, MFA decision simulation, operational-impact analysis, HOTP/TOTP fundamentals, replay prevention, rate limiting, and rollout planning.
 
 *Educational project using synthetic training records. It is not a production MFA service or a substitute for an independently reviewed identity-security implementation.*
-#   M u l t i - F a c t o r - S i g n - I n - P o l i c y - a n d - R o l l o u t  
- 
